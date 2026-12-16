@@ -4,6 +4,8 @@
 
 A browser-based dashboard that estimates the 24-hour risk of acute kidney injury in hospitalized trauma patients and explains each estimate with SHAP values.
 
+**바로 쓰기: https://minutae1026.github.io/aki-predictor/**
+
 > **연구용입니다. 임상 판단에 사용할 수 없습니다.**
 > 전향적 검증을 거치지 않았고, 의료기기로 허가받은 소프트웨어가 아닙니다.
 
