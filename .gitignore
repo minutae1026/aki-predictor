@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/app.js
+!/aki_engine.js
+!/aki_model.js
+!/AKI_Predictor.html
+!/demo/
+/demo/*
+!/demo/AKI_Predictor_screenshot.png
